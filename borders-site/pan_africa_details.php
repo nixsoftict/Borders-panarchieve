@@ -171,6 +171,8 @@ p{
 #content img{ max-width:100%; height:auto; }
 .archive-featured{ display:block; margin:0 auto 25px; }
 .archive-source{ font-size:16px !important; color:#555; margin-top:30px; }
+#content p, #content li, #content a, #content td, #content h2, #content h3, #content h4{ overflow-wrap:break-word; word-wrap:break-word; }
+#content table, #content iframe, #content video{ max-width:100%; }
 </style>
 </head>
 
