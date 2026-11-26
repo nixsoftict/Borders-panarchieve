@@ -1253,3 +1253,15 @@ div #scon .filter #tosin2 a:hover {
     line-height:23px;
     
 }
+/* Menu sits in the normal page flow, so page content always starts below it
+   however many rows the menu wraps onto (it used to overlap page titles). */
+#nav {
+	position: relative;
+	top: auto;
+}
+#topdiv {
+	padding-bottom: 20px;
+}
+.white_div {
+	padding-top: 30px;
+}
