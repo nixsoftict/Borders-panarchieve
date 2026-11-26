@@ -171,6 +171,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="health">Health Articles</a></li>
     </ul>
 	</li>
+          <li id="dropdown"><a href="javascript:;">Pan-Africa Archives</a>
+    <ul id="drop-nav">
+    <li><a href="pan_africa_olatoun.php">Olatoun Gabi-Williams</a></li>
+    <li><a href="pan_africa_lola.php">Lola Bailey</a></li>
+    </ul>
+  </li>
 	<li> <a href="workshops.php"> Workshops & Seminars</a></li>
     
    

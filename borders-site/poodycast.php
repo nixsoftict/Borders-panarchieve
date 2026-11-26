@@ -137,6 +137,12 @@ $totalPages_check = ceil($totalRows_check/$maxRows_check)-1;
         <li><a href="health">Health Articles</a></li>
     </ul>
 	</li>
+          <li id="dropdown"><a href="javascript:;">Pan-Africa Archives</a>
+    <ul id="drop-nav">
+    <li><a href="pan_africa_olatoun.php">Olatoun Gabi-Williams</a></li>
+    <li><a href="pan_africa_lola.php">Lola Bailey</a></li>
+    </ul>
+  </li>
  <li> <a href="workshops.php"> Workshops & Seminars</a></li>
 	
     <li><a href="Events">Events</a></li>
