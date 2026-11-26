@@ -112,6 +112,7 @@ $articles = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <ul id="drop-nav">
     <li><a href="pan_africa_olatoun.php">Olatoun Gabi-Williams</a></li>
     <li><a href="pan_africa_lola.php">Lola Bailey</a></li>
+    <li><a href="pan_africa_dami.php">Dami Williams-Shires</a></li>
     </ul>
   </li>
  <li> <a href="workshops.php"> Workshops & Seminars</a></li>

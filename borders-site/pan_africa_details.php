@@ -10,7 +10,8 @@ if (!$row_authordetails) {
   header("HTTP/1.0 404 Not Found");
   $row_authordetails = array('title' => 'Article not found', 'author' => '', 'author_slug' => '', 'details' => '<p>Sorry, this article could not be found.</p>', 'img' => '', 'date' => '', 'source_url' => '', 'describ' => '');
 }
-$authorPage = ($row_authordetails['author_slug'] == 'lola') ? 'pan_africa_lola.php' : 'pan_africa_olatoun.php';
+$authorPages = array('olatoun' => 'pan_africa_olatoun.php', 'lola' => 'pan_africa_lola.php', 'dami' => 'pan_africa_dami.php');
+$authorPage = isset($authorPages[$row_authordetails['author_slug']]) ? $authorPages[$row_authordetails['author_slug']] : 'pan_africa_olatoun.php';
 ?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -236,6 +237,7 @@ p{
     <ul id="drop-nav">
     <li><a href="pan_africa_olatoun.php">Olatoun Gabi-Williams</a></li>
     <li><a href="pan_africa_lola.php">Lola Bailey</a></li>
+    <li><a href="pan_africa_dami.php">Dami Williams-Shires</a></li>
     </ul>
   </li>
  <li> <a href="workshops.php"> Workshops & Seminars</a></li>

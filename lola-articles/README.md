@@ -1,6 +1,6 @@
 # Lola Bailey: articles
 
-Articles by Lola Bailey, exported from her author archive at https://pan-african.net/author/mopelola/ for her own blog.
+Articles by Lola Bailey, exported from the author archive at https://pan-african.net/author/mopelola/.
 
 Each folder holds `index.md` (Markdown with front matter) and an `images/` folder. Embedded videos and social posts appear as links.
 

@@ -1,6 +1,6 @@
 # Olatoun Gabi-Williams: articles
 
-Articles by Olatoun Gabi-Williams, exported from her author archive at https://pan-african.net/author/olatoun/ for her own blog.
+Articles by Olatoun Gabi-Williams, exported from the author archive at https://pan-african.net/author/olatoun/.
 
 Each folder holds `index.md` (Markdown with front matter) and an `images/` folder. Embedded videos and social posts appear as links.
 
