@@ -132,6 +132,8 @@ If the first stage is to build up expanded areas of free trade at home, [with ha
 
 Services were once performed personally on the spot, but today they increasingly link producers and consumers at distance. The fastest-growing sector of world trade is culture: entertainment, education, sports, media, software and information services. The future of the human economy lies in the inﬁnite scope for us to do intangible things for each other – like singing songs or telling stories. The largest global television audiences are for sporting events like the World Cup or the Olympic Games. The terrain here is not as rigidly mapped out. Africans are well-placed to compete because global audiences already like their music, plastic arts and movies. The largest music company, Universal, is betting on Afro-beat.
 
+[▶ Watch the video on YouTube](https://www.youtube.com/watch?v=V-dsPdUzUEQ)
+
 American popular culture is still that country’s most successful export. African popular culture could occupy that status for Africans too. Africa’s median age is under 20; the cultural industries would give young people something to do they might like. Look at what Rap [music](https://pan-african.net/tune-in-a-newbies-guide-to-5-popular-african-music-genres-2022/) has done for young African Americans or, for that matter, high life (forged in Brazil, Cuba and New Orleans) for Africa’s independence generation.
 
 **So you believe that Africa’s future is bright?**

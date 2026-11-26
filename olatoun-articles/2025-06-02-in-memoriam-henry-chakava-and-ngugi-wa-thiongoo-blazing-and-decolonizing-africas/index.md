@@ -12,6 +12,8 @@ featured_image: images/Ngugi_Zimbabwe-News-Now.jpeg
 
 In May 2019, I attended a 3-day seminar in Nairobi hosted by the International Publisher’s Association (IPA) and titled, *Africa Rising*. If you were to ask me what I took away from that event, I would say the wealth of insights and knowledge generously imparted by two patriarchs of the African book industry. The men were, Ngugi wa Thiong’o, world renowned author and scholar and decolonization activist, and Dr. Henry Chakava of East African Educational Publishers (EAEP).
 
+[▶ Watch the video on YouTube](https://www.youtube.com/watch?v=MQvFj7Lwpa4)
+
 It is true that the elderly men had difficulty standing for long periods of time but age had not extinguished the fire in their bellies. They were vigorous in their presentations on the stage, chronicling efforts they had dedicated their lives to making in order to see African languages restored to the centrality of African life.
 
 Brian Wafawarova, a past President of the South Africa Publishers Association (PASA), has written touchingly about what the intergenerational mix of people who attended that seminar meant to him, how it enriched  the Nairobi seminar. Even at the time, but especially now that they have left the world, for most of us convened at the Mӧvenpick Hotel, the presence of the two elders felt like a blessing. We experienced their presence like a prayer for Africa’s true rising.

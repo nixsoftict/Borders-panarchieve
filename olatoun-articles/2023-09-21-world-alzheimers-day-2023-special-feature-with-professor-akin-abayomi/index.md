@@ -20,6 +20,8 @@ Dive into this informative discussion to grasp the full spectrum of Alzheimer’
 
 GWAF was founded to help fill the gap in Alzheimer’s disease services and advocacy in Nigeria, and support caregivers and patients suffering from the disease. It was established in honour of the life and work of Dr. Gabi Williams, a physician and public health pioneer afflicted by the disease.
 
+[▶ Watch the video on YouTube](https://www.youtube.com/watch?v=qJoW86yfdfg)
+
 **Why is it important for Africans, in particular Lagosians/Nigerians, to know about Alzheimer’s disease?**
 
 Alzheimer’s disease is a progressive neurodegenerative disease that causes the death of nerve cells in the brain. It is the most common form of dementia, that typically affects people over the age of 65, but it can also occur in younger people.

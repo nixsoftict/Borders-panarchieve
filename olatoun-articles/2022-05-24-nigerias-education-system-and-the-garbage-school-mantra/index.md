@@ -24,6 +24,8 @@ All of these coupled with the dilapidated facilities, obsolete equipment or inst
 
 **The Garbage School Mantra**
 
+[▶ Watch the video on YouTube](https://www.youtube.com/watch?v=qdFkQSq5khA)
+
 The above picture of the seamy state of Nigeria’s education system can best be described as a ‘Garbage School System’. This is what the book *The Garbage School* projects. In the book, the pupils of a primary school are herded to farms every day by their teachers who should be guiding their studies. This is in addition to the dilapidated and poorly equipped classrooms staffed with unqualified teachers with which readers are confronted in the book. According to UNESCO, 27% of Nigeria’s teachers are unqualified. With this unconducive learning environment, the future of the pupils is in jeopardy. Fortunately, the pupils themselves rise to the occasion to demand better and quality education by revolting against the teachers.
 
 ![](images/The-Garbage-School-SDG4.png)
